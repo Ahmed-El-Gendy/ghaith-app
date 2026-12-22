@@ -25,4 +25,7 @@ ul{padding-inline-start:22px;margin:0;max-width:70ch}li{margin:8px 0}li::marker{
 .shots{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x proximity;padding:4px 2px 14px;margin-top:26px}
 figure{margin:0;flex:none;width:230px;scroll-snap-align:start}figure img{width:100%;height:auto;border-radius:18px;border:1px solid var(--line);display:block}
 figcaption{font-size:15px;line-height:1.45;margin-top:8px}
-.foot{border-top:1px solid var(--line)}
+.get span{border:1px solid #7fb59a;color:#dcefe4;padding:10px 18px;border-radius:12px}
+.dev{background:var(--sand)}.dev .in{display:flex;flex-wrap:wrap;gap:20px 32px;align-items:center}.dev .in>div{flex:1 1 300px}
+.dev img{border-radius:50%;flex:none}.dev h2{margin:0}.dev .role{font-weight:600;margin:0}
+.links{display:flex;flex-wrap:wrap;gap:0 22px;margin:0;max-width:none}.links a{padding:8px 0;font-weight:600}

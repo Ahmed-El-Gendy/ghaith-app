@@ -12,19 +12,26 @@ T = {
    soon="قريبًا", on_play="على Google Play", on_apple="على App Store", on_all="في المتاجر",
    where="على Google Play الآن الإصدار 1.0.7، وعلى App Store الإصدار 1.0.5. الإصدارات من 1.0.8 إلى 1.1.2 تصل معًا في تحديث واحد.",
    privacy="الخصوصية", privacy_text="صلواتك وعلاماتك وملاحظاتك وموقعك تبقى على هاتفك. لا إعلانات ولا حسابات ولا تحليلات. هذه الصفحة أيضًا لا تجمع أي بيانات عنك.",
-   policy="سياسة الخصوصية", close="نسأل الله أن يجعله صدقة جارية، ولا تنسونا من صالح دعائكم.", iphone="آيفون", shots="صور من الإصدار "),
+   policy="سياسة الخصوصية", close="نسأل الله أن يجعله صدقة جارية، ولا تنسونا من صالح دعائكم.", shots="صور من الإصدار ",
+   huawei="AppGallery: قريبًا", dev="المطوّر", name="أحمد الجندي", role="مهندس برمجيات ومطوّر أندرويد", portfolio="معرض الأعمال", email="البريد الإلكتروني", others="تطبيقات أخرى على Google Play"),
  "en": dict(dir="ltr", title="Ghaith: what's new in each version", h1="What's new in Ghaith", other="العربية", other_href="../", root="../",
    lead="Ghaith is an app for the Quran, prayer times and adhkar, with no ads. This page lists what changed in each version.",
    play="Google Play", apple="App Store", ask="Send an idea or a problem", jump="Versions",
    soon="Coming soon", on_play="On Google Play", on_apple="On the App Store", on_all="In the stores",
    where="Google Play has version 1.0.7 now, and the App Store has 1.0.5. Versions 1.0.8 to 1.1.2 arrive together in one update.",
    privacy="Privacy", privacy_text="Your prayers, bookmarks, notes and location stay on your phone. No ads, no accounts, no analytics. This page collects nothing about you either.",
-   policy="Privacy policy", close="May Allah make it a lasting charity. Please remember us in your duas.", iphone="iPhone", shots="Pictures of version "),
+   policy="Privacy policy", close="May Allah make it a lasting charity. Please remember us in your duas.", shots="Pictures of version ",
+   huawei="AppGallery: coming soon", dev="Developer", name="Ahmed El Gendy", role="Software engineer and Android developer", portfolio="Portfolio", email="Email", others="Other apps on Google Play"),
 }
 PLAY = "https://play.google.com/store/apps/details?id=com.sagendy.ghaith"
 APPLE = "https://apps.apple.com/app/id6846068490"
 FORM = "https://forms.gle/tyzg1H7dpSLF4vVm9"
 POLICY = "https://sites.google.com/view/appghaith/"
+OTHERS = "https://play.google.com/store/apps/dev?id=8927498897955912153"
+PORTFOLIO = "https://ahmed.sagendy.com"
+LINKEDIN = "https://linkedin.com/in/ahmed-elgendy56"
+GITHUB = "https://github.com/Ahmed-El-Gendy"
+EMAIL = "ahmed.abdulkader.elgendy@gmail.com"
 HERE = os.path.dirname(os.path.abspath(__file__))
 versions = json.load(open(os.path.join(HERE, "versions.json"), encoding="utf-8"))
 e = html.escape
@@ -56,9 +63,12 @@ def page(lang):
 <header class="band top"><div class="in">
 <div class="bar"><img src="{root}img/icon.png" alt="" width="56" height="56"><a class="lang" href="{t['other_href']}" lang="{'en' if lang == 'ar' else 'ar'}">{t['other']}</a></div>
 <h1>{e(t['h1'])}</h1><p>{e(t['lead'])}</p><p class="where">{e(t['where'])}</p>
-<div class="get"><a href="{PLAY}">{t['play']}</a><a href="{APPLE}">{t['apple']}</a></div>
-<nav aria-label="{e(t['jump'])}">{links}</nav></div></header>
+<div class="get"><a href="{PLAY}">{t['play']}</a><a href="{APPLE}">{t['apple']}</a><span>{t['huawei']}</span></div>
+<nav aria-label="{e(t['jump'])}">{links}<a href="#developer">{e(t['dev'])}</a></nav></div></header>
 <main>{body}</main>
+<section class="band dev" id="developer"><div class="in"><img src="{root}img/developer.jpg" alt="" width="148" height="148" loading="lazy">
+<div><p class="role">{e(t['dev'])}</p><h2>{e(t['name'])}</h2><p>{e(t['role'])}</p>
+<p class="links"><a href="{PORTFOLIO}">{e(t['portfolio'])}</a><a href="{LINKEDIN}">LinkedIn</a><a href="{GITHUB}">GitHub</a><a href="mailto:{EMAIL}">{e(t['email'])}</a><a href="{OTHERS}">{e(t['others'])}</a></p></div></div></section>
 <footer class="band foot"><div class="in"><h2>{e(t['privacy'])}</h2><p>{e(t['privacy_text'])}</p>
 <p><a href="{POLICY}">{e(t['policy'])}</a> &nbsp; <a href="{FORM}">{e(t['ask'])}</a></p><p>{e(t['close'])}</p></div></footer>
 </body></html>
