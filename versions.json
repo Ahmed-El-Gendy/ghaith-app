@@ -8,6 +8,7 @@
    {"ar":"«أخبار غيث»: رسائل عن الإصدارات الجديدة والأمور المهمة. يمكنك إيقافها من الإعدادات.","en":"“News from Ghaith”: messages about new versions and important things. You can turn them off in Settings."},
    {"ar":"«مشاركة التطبيق» في الإعدادات: أرسل رابط غيث لمن تحب.","en":"“Share the app” in Settings: send Ghaith's link to anyone."},
    {"ar":"زر «إصلاح» في فحص الأذان يفتح صفحة البطارية في إعدادات الهاتف.","en":"The Fix button in the adhan check opens the battery page of your phone's settings."},
+   {"ar":"إصلاح: صفحة الأذان كانت لا تظهر أحيانًا إذا بقي إشعار أذان سابق للصلاة نفسها.","en":"Fixed: the adhan page sometimes did not open when an older adhan notification for the same prayer was still there."},
    {"ar":"الوضع البسيط يبقى مفعّلًا حتى تضغط مطولًا على القفل.","en":"Simple mode stays on until you hold the lock."},
    {"ar":"الأرقام أصبحت 1 2 3، وأسماء الصلوات ومواقيتها أكبر في الرئيسية.","en":"Numbers in the Arabic app are now 1 2 3, and the prayer names and times on Home are bigger."}],
   "shots":[["home","الصفحة الرئيسية","Home"],["sound","تشغيل الصوت أو إيقافه من متابعة الصلوات","The sound can be turned off in the prayer tracker"],["surah_time","السورة ووقتها كاملًا على شاشة القفل","The surah and its full time on the lock screen"],["radio","ترددات الإذاعة في مدينتك","Radio stations in your city"]]},
