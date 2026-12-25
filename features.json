@@ -7,7 +7,7 @@
    {"ar":"على أندرويد تظهر صفحة الأذان على شاشة القفل وفيها زر الإيقاف.","en":"On Android the adhan page opens over the lock screen, with a stop button."},
    {"ar":"تذكير قبل الصلاة بالوقت الذي تختاره، وتعديل تلقائي عند تغيّر التوقيت الصيفي.","en":"A reminder before the prayer, as early as you like. Daylight saving changes are handled for you."}],
   "shots":[["prayer","مواقيت اليوم","Today's times"],["adhan","صفحة الأذان والهاتف مقفل","The adhan page on a locked phone"]]},
- {"id":"iqama","soon":true,"title":{"ar":"كم بقي على الإقامة؟","en":"How long until the iqama?"},
+ {"id":"iqama","android":true,"title":{"ar":"كم بقي على الإقامة؟","en":"How long until the iqama?"},
   "text":{"ar":"بعد الأذان يبدأ العدّ التنازلي للإقامة في الصفحة الرئيسية وصفحة الصلاة والإشعار.","en":"After the adhan, Home, the prayer page and the notification count down to the iqama."},
   "points":[
    {"ar":"اختر الدقائق لكل صلاة كما في مسجدك.","en":"Set the minutes for each prayer, as in your mosque."},
@@ -17,7 +17,7 @@
   "text":{"ar":"سجّل كل صلاة: في وقتها، أو قضاءً، أو لم تُصلَّ. السجل على هاتفك وحدك.","en":"Mark each prayer: on time, made up, or missed. The record stays on your phone, only for you."},
   "points":[
    {"ar":"عدّاد لكل صلاة فائتة، تنقصه كلما قضيت واحدة.","en":"A counter for each missed prayer. Lower it each time you make one up."},
-   {"ar":"في التحديث القادم: عدد الأيام المتتالية، والتسجيل من الصفحة الرئيسية، وصوت قصير عند التسجيل.","en":"In the next update: your days in a row, marking from Home, and a short sound when you mark a prayer."}],
+   {"ar":"على أندرويد الآن، وقريبًا على آيفون: عدد الأيام المتتالية، والتسجيل من الصفحة الرئيسية، وصوت قصير عند التسجيل.","en":"On Android now, on iPhone soon: your days in a row, marking from Home, and a short sound when you mark a prayer."}],
   "shots":[["tracker","صلوات اليوم وعدّاد الفوائت","Today's prayers and the missed counter"]]},
  {"id":"quran","title":{"ar":"القرآن الكريم","en":"The Quran"},
   "text":{"ar":"مصحف بصفحات مصحف المدينة الـ604. اضغط على أي آية لترى تفسيرها أو ترجمتها.","en":"The 604 pages of the Madinah mushaf. Tap any ayah for its translation or tafsir."},
@@ -26,7 +26,7 @@
    {"ar":"علامات ملوّنة، ومشاركة الآية نصًا أو صورة، والعودة إلى آخر صفحة قرأتها.","en":"Coloured bookmarks, sharing an ayah as text or as a picture, and a way back to your last page."},
    {"ar":"خطة ختمة: اختر عدد الأيام أو عدد الصفحات، ويخبرك غيث بورد كل يوم.","en":"A khatma plan: choose the days or the pages, and Ghaith tells you what to read each day."}],
   "shots":[["reader","صفحة من سورة يس","Surah Yaseen with the translation"],["sheet","التفسير الميسّر للآية","One ayah and its translation"],["khatma","خطة الختمة","A khatma plan"]]},
- {"id":"listen","soon":true,"title":{"ar":"استمع إلى القرآن","en":"Listen to the Quran"},
+ {"id":"listen","android":true,"title":{"ar":"استمع إلى القرآن","en":"Listen to the Quran"},
   "text":{"ar":"بصوت الشيخ محمود خليل الحصري أو الشيخ عبد الباسط عبد الصمد. حمّل مرة واحدة، ثم استمع بدون إنترنت.","en":"Mahmoud Khalil Al-Husary or Abdul Basit Abdus-Samad. Download once, then listen without internet."},
   "points":[
    {"ar":"حمّل سورة أو جزءًا أو القرآن كاملًا. القرآن كاملًا 333 ميجابايت للحصري و248 لعبد الباسط.","en":"Download a surah, a juz or the whole Quran: 333 MB for Al-Husary, 248 MB for Abdul Basit."},
@@ -39,7 +39,7 @@
    {"ar":"أخفِ كل الكلمات، أو سطرًا بعد سطر، أو أظهر أول كلمة من كل آية.","en":"Hide everything, every other line, or keep the first word of each ayah."},
    {"ar":"علّم الصفحة التي حفظتها، فتعود للمراجعة بعد 1 و3 و7 و14 و30 يومًا.","en":"Mark a page as memorised, and it comes back for review after 1, 3, 7, 14 and 30 days."}],
   "shots":[["hifz","وضع الحفظ","Hifz mode"]]},
- {"id":"recite","soon":true,"title":{"ar":"سمّع من حفظك","en":"Recite from memory"},
+ {"id":"recite","android":true,"title":{"ar":"سمّع من حفظك","en":"Recite from memory"},
   "text":{"ar":"اقرأ بصوتك فتظهر الكلمات واحدة بعد الأخرى. الكلمة التي نسيتها أو غيّرتها يظهر تحتها خط أحمر.","en":"Recite aloud and the words appear one by one. A word you left out or changed gets a red line."},
   "points":[
    {"ar":"يُفحص صوتك على هاتفك فقط، فلا يُحفظ ولا يُرسل.","en":"Your voice is checked on your phone only. It is not saved and not sent."},
@@ -52,21 +52,21 @@
    {"ar":"اضغط لتعدّ، وعند اكتمال العدد ينتقل إلى الذكر التالي وحده.","en":"Tap to count. When the count is full, the next dhikr opens by itself."},
    {"ar":"تذكير بأذكار الصباح والمساء والنوم.","en":"Reminders for the morning, evening and sleep adhkar."},
    {"ar":"سبحة بعدد 33 أو 100 أو أي عدد تختاره.","en":"A tasbih that counts to 33, 100 or any number you choose."},
-   {"ar":"في التحديث القادم: الاستماع إلى الأذكار بتسجيلات قُورنت بالنص المكتوب، ومشاركة أي ذكر كمقطع صوتي.","en":"In the next update: listen to the adhkar, with recordings compared with the written text, and share a dhikr as sound."}],
+   {"ar":"على أندرويد الآن، وقريبًا على آيفون: الاستماع إلى الأذكار بتسجيلات قُورنت بالنص المكتوب، ومشاركة أي ذكر كمقطع صوتي.","en":"On Android now, on iPhone soon: listen to the adhkar, with recordings compared with the written text, and share a dhikr as sound."}],
   "shots":[["adhkar","حصن المسلم","Hisn al-Muslim"],["morning","ذكر مع العدّاد","A dhikr with its counter"],["tasbih","السبحة","The tasbih"]]},
  {"id":"hadith","title":{"ar":"الحديث النبوي","en":"Hadith"},
   "text":{"ar":"الأربعون النووية، والأربعون القدسية، ورياض الصالحين، وحديث جديد كل يوم.","en":"The Forty of Imam Nawawi, the Forty Hadith Qudsi, Riyad as-Salihin, and a hadith for each day."},
   "points":[
    {"ar":"يظهر من رواه مع الحديث.","en":"Each hadith shows who narrated it."},
    {"ar":"بحث واحد في القرآن والحديث والأذكار.","en":"One search for the Quran, hadith and adhkar."},
-   {"ar":"في التحديث القادم: شرح الأحاديث وفوائدها من موسوعة الأحاديث HadeethEnc.com، وأكثر من 2200 حديث آخر للتحميل.","en":"In the next update: explanations of the hadiths from HadeethEnc.com, and over 2,200 more hadiths to download."}],
+   {"ar":"على أندرويد الآن، وقريبًا على آيفون: شرح الأحاديث وفوائدها من موسوعة الأحاديث HadeethEnc.com، وأكثر من 2200 حديث آخر للتحميل.","en":"On Android now, on iPhone soon: explanations of the hadiths from HadeethEnc.com, and over 2,200 more hadiths to download."}],
   "shots":[["hadith","مجموعات الحديث","The hadith collections"]]},
  {"id":"qibla","title":{"ar":"القبلة والتقويم الهجري","en":"Qibla and Hijri calendar"},
   "text":{"ar":"بوصلة تشير إلى الكعبة، وتخبرك إن كانت دقتها ضعيفة وكيف تضبطها.","en":"A compass that points to the Kaaba. It tells you when its accuracy is low and how to adjust it."},
   "points":[
    {"ar":"تقويم أم القرى مع الأيام البيض والمناسبات. يمكنك تعديله يومًا أو يومين.","en":"The Umm al-Qura calendar with the White Days and occasions. You can move it by one or two days."}],
   "shots":[["qibla","اتجاه القبلة","Qibla direction"],["calendar","التقويم الهجري","The Hijri calendar"]]},
- {"id":"radio","soon":true,"title":{"ar":"إذاعة القرآن الكريم","en":"Quran radio"},
+ {"id":"radio","android":true,"title":{"ar":"إذاعة القرآن الكريم","en":"Quran radio"},
   "text":{"ar":"إذاعة القرآن الكريم من القاهرة، بث مباشر داخل التطبيق.","en":"Cairo Quran Radio, live in the app."},
   "points":[
    {"ar":"بلا إنترنت؟ يعرض غيث ترددات FM و AM في مدينتك، في أكثر من 300 مدينة ومنطقة في 16 دولة.","en":"No internet? Ghaith lists the FM and AM stations of your city: more than 300 places in 16 countries."}],

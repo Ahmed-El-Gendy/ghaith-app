@@ -1,5 +1,5 @@
 [
- {"v":"1.1.2","state":"soon",
+ {"v":"1.1.2","state":"play",
   "title":{"ar":"شرح الأحاديث، وتسجيلات الأذكار، والإذاعة في مدينتك","en":"Hadith explanations, adhkar recordings, and radio in your city"},
   "items":[
    {"ar":"صوت قصير عندما تسجّل أنك صلّيت، في الصفحة الرئيسية وفي الويدجت. لا يُسمع إذا كان الهاتف صامتًا، ويمكنك إيقافه.","en":"A short sound when you mark a prayer as prayed, on Home and in the widget. It is silent when your phone is on silent, and you can turn it off."},
@@ -15,12 +15,13 @@
    {"ar":"زر «إصلاح» في فحص الأذان يفتح صفحة البطارية في إعدادات الهاتف.","en":"The Fix button in the adhan check opens the battery page of your phone's settings."},
    {"ar":"الوضع البسيط يبقى مفعّلًا حتى تضغط مطولًا على القفل.","en":"Simple mode stays on until you hold the lock."},
    {"ar":"الأرقام أصبحت 1 2 3، وأسماء الصلوات ومواقيتها أكبر في الرئيسية.","en":"Numbers in the Arabic app are now 1 2 3, and the prayer names and times on Home are bigger."},
+   {"ar":"بحث أسرع في القرآن والحديث والأذكار والمدن، بدون توقف أثناء الكتابة.","en":"Faster search in the Quran, hadith, adhkar and cities, with no pauses while you type."},
    {"ar":"إصلاح: الأذان لا يتوقف عند فتح قائمة الإشعارات، ويعمل أيضًا بعد إعادة تشغيل الهاتف مباشرة.","en":"Fixed: the adhan no longer stops when you open the notification menu, and it also plays just after the phone restarts."},
    {"ar":"إصلاح: صفحة الأذان كانت لا تظهر أحيانًا إذا بقي إشعار أذان سابق للصلاة نفسها.","en":"Fixed: the adhan page sometimes did not open when an older adhan notification for the same prayer was still there."},
    {"ar":"إصلاح: عند مشاركة حديث لا تُضاف قبله أي جملة ليست من نصه.","en":"Fixed: a shared hadith no longer begins with a sentence that is not part of its text."},
    {"ar":"إصلاح: بعض أبواب حصن المسلم، مثل «كفارة المجلس»، كانت لا تظهر في البحث.","en":"Fixed: the search did not find some chapters of Hisn al-Muslim, such as “The Expiation of Assembly”."}],
   "shots":[["home","الصفحة الرئيسية","Home"],["sound","تشغيل الصوت أو إيقافه من متابعة الصلوات","The sound can be turned off in the prayer tracker"],["surah_time","السورة ووقتها كاملًا على شاشة القفل","The surah and its full time on the lock screen"],["radio","ترددات الإذاعة في مدينتك","Radio stations in your city"]]},
- {"v":"1.1.1","state":"soon",
+ {"v":"1.1.1","state":"play",
   "title":{"ar":"الوقت المتبقي على الإقامة","en":"Time left to the iqama"},
   "items":[
    {"ar":"بعد الأذان يبدأ العدّ التنازلي للإقامة في الصفحة الرئيسية وصفحة الصلاة والوضع البسيط والإشعار.","en":"After the adhan, Home, the prayer page, Simple mode and the notification count down to the iqama."},
@@ -28,7 +29,7 @@
    {"ar":"تحميل القرآن كاملًا أصبح أصغر بكثير: 333 ميجابايت للحصري و248 لعبد الباسط.","en":"The whole Quran is a much smaller download: 333 MB for Al-Husary and 248 MB for Abdul Basit."},
    {"ar":"تسجيلات الأذكار تبدأ من الذكر نفسه، وفُحصت مطابقتها للنص المكتوب.","en":"The adhkar recordings begin at the dhikr itself, and were checked against the written text."}],
   "shots":[["iqama","العدّ التنازلي للإقامة","Countdown to the iqama"],["iqama_settings","دقائق الإقامة لكل صلاة","Iqama minutes for each prayer"]]},
- {"v":"1.1.0","state":"soon",
+ {"v":"1.1.0","state":"play",
   "title":{"ar":"سمّع من حفظك","en":"Recite from memory"},
   "items":[
    {"ar":"اقرأ من حفظك وتظهر الكلمات واحدة بعد الأخرى. الكلمة التي نسيتها أو غيّرتها يظهر تحتها خط أحمر.","en":"Recite, and the words appear one by one. A word you left out or changed gets a red line."},
@@ -36,7 +37,7 @@
    {"ar":"يُفحص صوتك على هاتفك فقط، فلا يُحفظ ولا يُرسل.","en":"Your voice is checked on your phone only. It is not saved and not sent."},
    {"ar":"الأداة تساعد على الحفظ، ولا تُعلّم التجويد ولا تغني عن المعلّم.","en":"It helps you memorise. It does not teach tajweed or replace a teacher."}],
   "shots":[["recite","الكلمات تظهر مع قراءتك","Words appear as you recite"]]},
- {"v":"1.0.9","state":"soon",
+ {"v":"1.0.9","state":"play",
   "title":{"ar":"استمع إلى القرآن والأذكار","en":"Listen to the Quran and adhkar"},
   "items":[
    {"ar":"تلاوة الشيخ محمود خليل الحصري والشيخ عبد الباسط عبد الصمد. حمّل آية أو صفحة أو سورة أو جزءًا أو القرآن كاملًا، ثم استمع بدون إنترنت.","en":"Mahmoud Khalil Al-Husary and Abdul Basit Abdus-Samad. Download an ayah, a page, a surah, a juz or the whole Quran, then listen offline."},
@@ -44,7 +45,7 @@
    {"ar":"الاستماع إلى تسجيلات الأذكار.","en":"Recordings of the adhkar."},
    {"ar":"إذاعة القرآن الكريم من القاهرة، بث مباشر.","en":"Cairo Quran radio, live."}],
   "shots":[["listen","الاستماع من المصحف","Listening from the mushaf"],["recitations","تحميل التلاوات","Downloading recitations"]]},
- {"v":"1.0.8","state":"soon",
+ {"v":"1.0.8","state":"play",
   "title":{"ar":"أيام المواظبة على الصلاة","en":"Your prayer streak"},
   "items":[
    {"ar":"الصلوات الخمس في الصفحة الرئيسية مع عدد الأيام المتتالية.","en":"Today's five prayers on Home, with the days in a row."},

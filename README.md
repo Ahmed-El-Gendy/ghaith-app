@@ -13,7 +13,7 @@ No analytics, no cookies, no outside files.
 
 Pictures are 480 px wide. Then run `python build.py`, commit and push.
 
-When a version reaches a store: change its `state` in `versions.json` (`soon`, `play`, `apple` or `all`), remove `"soon": true`
-and the words "In the next update" in `features.json`, and correct `where` and `note` in `build.py`.
+When a version reaches a store: change its `state` in `versions.json` (`soon`, `play`, `apple` or `all`), and when it reaches the App Store remove `"android": true`
+and the words "On Android now, on iPhone soon" in `features.json`, and correct `where` and `note` in `build.py`.
 
 Font: IBM Plex Sans Arabic, © IBM Corp., [SIL Open Font License 1.1](https://openfontlicense.org).

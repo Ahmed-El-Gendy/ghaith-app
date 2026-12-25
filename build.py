@@ -5,8 +5,8 @@ whats-new/index.html, en/whats-new/index.html  what changed in each version (ver
 
 A new version: add it at the top of versions.json, put its pictures in img/ as <version>_<name>_ar.jpg and _en.jpg
 (480 px wide), run `python build.py`, commit and push. "state": "all" (in every store), "play", "apple" or "soon".
-A new feature: add it to features.json with pictures img/f_<name>_ar.jpg and _en.jpg. "soon": true gives it the
-label "Next update"; remove it when the version is in the stores, and correct "where" below.
+A new feature: add it to features.json with pictures img/f_<name>_ar.jpg and _en.jpg. "android": true gives it the
+label "On Android now, on iPhone soon"; remove it when the App Store has the version, and correct "where" and "note" below.
 """
 import html, json, os
 
@@ -15,10 +15,10 @@ T = {
    lead="القرآن ومواقيت الصلاة والأذكار في تطبيق واحد، مجاني وبدون إعلانات، ويعمل بدون إنترنت.",
    news_title="الجديد في غيث: كل إصدار وما تغيّر فيه", news_h1="الجديد في غيث", news_lead="ما تغيّر في كل إصدار، من الأحدث إلى الأقدم.",
    play="Google Play", apple="App Store", huawei="AppGallery: قريبًا", ask="اكتب لنا رأيك أو مشكلة",
-   about="عن غيث", features="ماذا يفعل غيث؟", news="الجديد", questions="أسئلة", dev="المطوّر", versions="الإصدارات", next="في التحديث القادم",
+   about="عن غيث", features="ماذا يفعل غيث؟", news="الجديد", questions="أسئلة", dev="المطوّر", versions="الإصدارات", next="على أندرويد الآن، وقريبًا على آيفون",
    soon="قريبًا", on_play="على Google Play", on_apple="على App Store", on_all="في المتاجر",
-   where="على Google Play الآن الإصدار 1.0.7، وعلى App Store الإصدار 1.0.5. الإصدارات من 1.0.8 إلى 1.1.2 تصل معًا في تحديث واحد.",
-   note="الصور من الإصدار 1.1.2 الذي يصل قريبًا. ما عليه علامة «في التحديث القادم» ليس في المتاجر بعد.",
+   where="على Google Play الآن الإصدار 1.1.2، وعلى App Store الإصدار 1.0.5. يصل الجديد إلى آيفون في تحديث واحد قريبًا.",
+   note="الصور من الإصدار 1.1.2 على أندرويد. ما عليه علامة «قريبًا على آيفون» لم يصل إلى آيفون بعد.",
    newest="أحدث إصدار", all_news="كل ما تغيّر في كل إصدار",
    privacy="الخصوصية", privacy_text="صلواتك وعلاماتك وملاحظاتك وموقعك تبقى على هاتفك. لا إعلانات ولا حسابات ولا تحليلات. وهذا الموقع لا يجمع أي بيانات عنك.",
    policy="سياسة الخصوصية", close="نسأل الله أن يجعله صدقة جارية، ولا تنسونا من صالح دعائكم.", shots="صور: ",
@@ -27,10 +27,10 @@ T = {
    lead="The Quran, prayer times and adhkar in one app. Free, with no ads, and it works without internet.",
    news_title="What's new in Ghaith: every version", news_h1="What's new in Ghaith", news_lead="What changed in each version, newest first.",
    play="Google Play", apple="App Store", huawei="AppGallery: coming soon", ask="Send an idea or a problem",
-   about="About Ghaith", features="What does Ghaith do?", news="What's new", questions="Questions", dev="Developer", versions="Versions", next="Next update",
+   about="About Ghaith", features="What does Ghaith do?", news="What's new", questions="Questions", dev="Developer", versions="Versions", next="On Android now, on iPhone soon",
    soon="Coming soon", on_play="On Google Play", on_apple="On the App Store", on_all="In the stores",
-   where="Google Play has version 1.0.7 now, and the App Store has 1.0.5. Versions 1.0.8 to 1.1.2 arrive together in one update.",
-   note="The pictures are from version 1.1.2, which arrives soon. Parts with the label “Next update” are not in the stores yet.",
+   where="Google Play has version 1.1.2 now, and the App Store has 1.0.5. The new features come to iPhone soon, in one update.",
+   note="The pictures are from version 1.1.2 on Android. Parts with the label “on iPhone soon” are not on iPhone yet.",
    newest="Newest version", all_news="Everything that changed in each version",
    privacy="Privacy", privacy_text="Your prayers, bookmarks, notes and location stay on your phone. No ads, no accounts, no analytics. This website collects nothing about you either.",
    policy="Privacy policy", close="May Allah make it a lasting charity. Please remember us in your duas.", shots="Pictures: ",
@@ -70,7 +70,7 @@ def feature(f, lang, i):
             f'<img src="{root}img/{n}.png" alt="" width="{w}" height="{h}" loading="lazy">' for n, w, h in WIDGETS[lang]) + "</div>"
     else:
         side = row(t["shots"] + f["title"][lang], figs)
-    chip = f'<p class="tag"><span class="wait">{e(t["next"])}</span></p>' if f.get("soon") else ""
+    chip = f'<p class="tag"><span class="wait">{e(t["next"])}</span></p>' if f.get("android") else ""
     points = "".join(f"<li>{e(p[lang])}</li>" for p in f["points"])
     return (f'<section class="band{" mint" if i % 2 else ""}" id="{f["id"]}"><div class="in feature n{len(figs)}">'
             f'<div class="words">{chip}<h2>{e(f["title"][lang])}</h2><p>{e(f["text"][lang])}</p><ul>{points}</ul></div>{side}</div></section>')
